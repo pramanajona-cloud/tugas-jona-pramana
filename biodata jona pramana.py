@@ -1,0 +1,5 @@
+print ("hello world")
+print ("nama saya jona pramana")
+print ("asal dari tempilang")
+print ("luluusan dari sman 1 tempilang")
+print ("hobi game dan menonton film")
